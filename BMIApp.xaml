@@ -3,19 +3,19 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="zaleskjn_BMICalculatorApp.BMIApp"
              Title="BMIApp">
-    <Grid RowDefinitions="Auto,Auto,*"
+    <Grid RowDefinitions="Auto,Auto,Auto, *"
        ColumnDefinitions="*,*"
        Margin="20"
        RowSpacing="30"
        ColumnSpacing="20">
 
-        <Label Text="Gesture Example"
+        <Label Text="BMI Calculator"
             Grid.Row="0"
             Grid.Column="0"
             Grid.ColumnSpan="2"
             FontSize="Large"
             TextColor="#0a0e29"/>
-
+        <!--Male Button-->
         <Frame Grid.Row="1"
             Grid.Column="0" 
             Padding="20"
@@ -35,7 +35,7 @@
                                    Tapped="TapMale_Tapped"/>
             </Frame.GestureRecognizers>
         </Frame>
-
+        <!--Female Button-->
         <Frame Grid.Row="1"
             Grid.Column="1"
             Padding="20"
@@ -54,30 +54,12 @@
                                    Tapped="TapFemale_Tapped"/>
             </Frame.GestureRecognizers>
         </Frame>
-
-        <Frame Grid.Row="2"
-            Grid.Column="1"
-            Padding="20"
-            CornerRadius="15"
-            HasShadow="True"
-            x:Name="FrameFemale">
-            <VerticalStackLayout Spacing="10">
-                <Image Source="female"
-                    HeightRequest="100" />
-                <Label Text="Female"
-                    HorizontalOptions="Center"
-                    FontSize="Body" />
-            </VerticalStackLayout>
-            <Frame.GestureRecognizers>
-                <TapGestureRecognizer x:Name="TapFemale"
-                                   Tapped="TapFemale_Tapped"/>
-            </Frame.GestureRecognizers>
-        </Frame>
-
+        <!--Height Slider-->
         <Frame
             Grid.Row="2"
             Grid.Column="0"
-            Grid.ColumnSpan="1"
+            Grid.ColumnSpan="2"
+            VerticalOptions="Start"
             Padding="20"
             CornerRadius="15"
             HasShadow="True">
@@ -92,21 +74,24 @@
                     Value="50"
                     MinimumTrackColor="Red"
                     MaximumTrackColor="Black"
-                    x:Name="HeightSlider"/>
+                    ThumbColor="Red"
+                    x:Name="HeightSlider"
+                    ValueChanged="HeightSlider_Changed"/>
                 <Label
                     Text="50"
-                    HorizontalOptions="Center"/>
+                    HorizontalOptions="Center"
+                    x:Name="LblHeight"/>
             </VerticalStackLayout>
         </Frame>
-
+        <!--Weight Slider-->
         <Frame
             Grid.Row="3"
-            Grid.RowSpan="1"
             Grid.Column="0"
-            Grid.ColumnSpan="1"
+            Grid.ColumnSpan="2"
             Padding="20"
             CornerRadius="15"
-            HasShadow="True">
+            HasShadow="True"
+            VerticalOptions="Start">
             <VerticalStackLayout>
                 <Label
                     Text="Weight(lbs)"
@@ -118,13 +103,16 @@
                     Value="90"
                     MinimumTrackColor="Red"
                     MaximumTrackColor="Black"
-                    x:Name="WeightSlider"/>
+                    ThumbColor="Red"
+                    x:Name="WeightSlider"
+                    ValueChanged="WeightSlider_Changed"/>
                 <Label
                     Text="90"
-                    HorizontalOptions="Center"/>
+                    HorizontalOptions="Center"
+                    x:Name="LblWeight"/>
             </VerticalStackLayout>
         </Frame>
-
+        <!--Calculate Button-->
         <Button Grid.Row="4"
              Grid.Column="0"
              Grid.ColumnSpan="2"
