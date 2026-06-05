@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zaleskjn_BMICalculatorApp.BMIApp"
+             Title="BMIApp">
+    <Grid RowDefinitions="Auto,Auto,*"
+       ColumnDefinitions="*,*"
+       Margin="20"
+       RowSpacing="30"
+       ColumnSpacing="20">
+
+        <Label Text="Gesture Example"
+            Grid.Row="0"
+            Grid.Column="0"
+            Grid.ColumnSpan="2"
+            FontSize="Large"
+            TextColor="#0a0e29"/>
+
+        <Frame Grid.Row="1"
+            Grid.Column="0" 
+            Padding="20"
+            CornerRadius="15"
+            HasShadow="True"
+            BorderColor="#0a0e29"
+            x:Name="FrameMale">
+            <VerticalStackLayout Spacing="10">
+                <Image Source="male"
+                    HeightRequest="100"/>
+                <Label Text="Male"
+                    HorizontalOptions="Center"
+                    FontSize="Body"/>
+            </VerticalStackLayout>
+            <Frame.GestureRecognizers>
+                <TapGestureRecognizer x:Name="TapMale"
+                                   Tapped="TapMale_Tapped"/>
+            </Frame.GestureRecognizers>
+        </Frame>
+
+        <Frame Grid.Row="1"
+            Grid.Column="1"
+            Padding="20"
+            CornerRadius="15"
+            HasShadow="True"
+            x:Name="FrameFemale">
+            <VerticalStackLayout Spacing="10">
+                <Image Source="female"
+                    HeightRequest="100" />
+                <Label Text="Female"
+                    HorizontalOptions="Center"
+                    FontSize="Body" />
+            </VerticalStackLayout>
+            <Frame.GestureRecognizers>
+                <TapGestureRecognizer x:Name="TapFemale"
+                                   Tapped="TapFemale_Tapped"/>
+            </Frame.GestureRecognizers>
+        </Frame>
+
+        <Frame Grid.Row="2"
+            Grid.Column="1"
+            Padding="20"
+            CornerRadius="15"
+            HasShadow="True"
+            x:Name="FrameFemale">
+            <VerticalStackLayout Spacing="10">
+                <Image Source="female"
+                    HeightRequest="100" />
+                <Label Text="Female"
+                    HorizontalOptions="Center"
+                    FontSize="Body" />
+            </VerticalStackLayout>
+            <Frame.GestureRecognizers>
+                <TapGestureRecognizer x:Name="TapFemale"
+                                   Tapped="TapFemale_Tapped"/>
+            </Frame.GestureRecognizers>
+        </Frame>
+
+        <Frame
+            Grid.Row="2"
+            Grid.Column="0"
+            Grid.ColumnSpan="1"
+            Padding="20"
+            CornerRadius="15"
+            HasShadow="True">
+            <VerticalStackLayout>
+                <Label
+                    Text="Height(inches)"
+                    HorizontalOptions="Center"
+                    FontAttributes="Bold"/>
+                <Slider
+                    Minimum="0"
+                    Maximum="100"
+                    Value="50"
+                    MinimumTrackColor="Red"
+                    MaximumTrackColor="Black"
+                    x:Name="HeightSlider"/>
+                <Label
+                    Text="50"
+                    HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Frame>
+
+        <Frame
+            Grid.Row="3"
+            Grid.RowSpan="1"
+            Grid.Column="0"
+            Grid.ColumnSpan="1"
+            Padding="20"
+            CornerRadius="15"
+            HasShadow="True">
+            <VerticalStackLayout>
+                <Label
+                    Text="Weight(lbs)"
+                    HorizontalOptions="Center"
+                    FontAttributes="Bold"/>
+                <Slider
+                    Minimum="0"
+                    Maximum="300"
+                    Value="90"
+                    MinimumTrackColor="Red"
+                    MaximumTrackColor="Black"
+                    x:Name="WeightSlider"/>
+                <Label
+                    Text="90"
+                    HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Frame>
+
+        <Button Grid.Row="4"
+             Grid.Column="0"
+             Grid.ColumnSpan="2"
+             Text="Calculate BMI"
+             FontSize="Medium"
+             Padding="20"
+             FontAttributes="Bold"
+             VerticalOptions="End"
+             CornerRadius="15"
+             BackgroundColor="#0a0e29"
+             x:Name="BtnSubmit"
+             Clicked="Btn_Clicked"/>
+    </Grid>
+</ContentPage>
+    
