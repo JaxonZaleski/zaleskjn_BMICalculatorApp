@@ -29,33 +29,8 @@ public partial class ResultPage : ContentPage
         bmiCalc.Text = "Calculated BMI: " + bmi.ToString().Substring(0,5);
         bmiCategory.Text = "BMI Category: " + category;
     }
-
-
-
     private string HealthCategory()
     {
-
-        //What user needs to do under certain BMI categories
-        //string underweight = "  -Increase calorie intake with nutrient-" +
-        //                     "rich foods (e.g., nuts, lean protein, whole grains).\n" +
-        //                     "  -Incorporate strength training " +
-        //                     "to build muscle mass.\n   -Consult a nutritionist " +
-        //                     "if needed.";
-        //string normalWeight = " -Maintain a balanced diet with proteins, " +
-        //                      "healthy fats, and fiber.\n   -Stay physically " +
-        //                      "active with at least 150 minutes of excersise " +
-        //                      "per week.\n  -Keep regular check-ups to monitor " +
-        //                      "overall health.";
-        //string overweight = "   -Reduce processed foods and focus on portion control." +
-        //                    "\n -Engage in regular aerobic excercises (e.g., jogging, " +
-        //                    "swimming) and strength training.\n -Drink plenty of water " +
-        //                    "and track your progress.";
-        //string obese = "    -Consult a doctor for personalized guidence.\n  -Start with " +
-        //               "low impact excersises (e.g., walking, cycling).\n   -Follow a " +
-        //               "structured weight-loss meal plan and consider behavioral " +
-        //               "therapy for lifestyle changes.\n    -Avoid sugary drinks and " +
-        //               "maintain a consistent sleep schedule.";
-
         if (Choice == "Male")
         {
             if (bmi < 18.5)
@@ -96,10 +71,7 @@ public partial class ResultPage : ContentPage
             }
             return "";
         }
-    }
-    
-    
-    
+    }    
     private async void BtnSubmit_Clicked(object sender, EventArgs e)
     {
         await ToHealthPage(sender, e);
@@ -107,7 +79,6 @@ public partial class ResultPage : ContentPage
     //Sends to result page
     async Task ToHealthPage(object sender, EventArgs e)
     {
-        await Navigation.PushAsync(new HealthPage(category, bmi));
+        await Navigation.PushAsync(new HealthPage(Choice, bmi));
     }
-
 }

@@ -4,10 +4,9 @@
              x:Class="zaleskjn_BMICalculatorApp.HealthPage"
              Title="HealthPage">
     <ContentPage.ToolbarItems>
-        <ToolbarItem Text=""
-                     IconImageSource="homeicon.jpg"
-                     Order="Primary">
-            
+        <ToolbarItem Text="Home"
+                     Order="Primary"
+                     Clicked="BtnSubmit_Clicked">
         </ToolbarItem>
         <!--Clicked="BtnSubmit_Clicked"/>-->
     </ContentPage.ToolbarItems>
@@ -34,7 +33,7 @@
                 HasShadow="True"
                 VerticalOptions="Center">
                 <VerticalStackLayout>
-                    <Label x:Name="Health Recommendation">Recommendation:</Label>
+                    <Label x:Name="HealthRecommendation">Recommendation:</Label>
                 </VerticalStackLayout>
             </Frame>
         </Grid>
