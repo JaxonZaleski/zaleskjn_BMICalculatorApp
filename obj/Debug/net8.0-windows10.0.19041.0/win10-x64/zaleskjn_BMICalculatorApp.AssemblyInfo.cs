@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("zaleskjn_BMICalculatorApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+d7607f410a6aba0840a79ab3527adfff04e69fb4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+1b202392bf44184953f9b64103a6ca0bf9a0b8fd")]
 [assembly: System.Reflection.AssemblyProductAttribute("zaleskjn_BMICalculatorApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("zaleskjn_BMICalculatorApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

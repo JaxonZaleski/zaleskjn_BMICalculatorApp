@@ -3,10 +3,40 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="zaleskjn_BMICalculatorApp.HealthPage"
              Title="HealthPage">
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text=""
+                     IconImageSource="homeicon.jpg"
+                     Order="Primary">
+            
+        </ToolbarItem>
+        <!--Clicked="BtnSubmit_Clicked"/>-->
+    </ContentPage.ToolbarItems>
     <VerticalStackLayout>
-        <Label 
-            Text="Heatlh Recommendations"
-            VerticalOptions="Start" 
-            HorizontalOptions="Center" />
+        <Grid RowDefinitions="Auto,Auto,Auto, *"
+            ColumnDefinitions="*,*"
+            Margin="20"
+            RowSpacing="30"
+            ColumnSpacing="20">
+
+            <Label Text="Health Recommendation"
+                Grid.Row="0"
+                Grid.Column="0"
+                Grid.ColumnSpan="2"
+                FontSize="Large"
+                TextColor="#0a0e29"/>
+            <!--BMI Frame-->
+            <Frame
+                Grid.Row="2"
+                Grid.Column="0"
+                Grid.ColumnSpan="2"
+                Padding="20"
+                CornerRadius="15"
+                HasShadow="True"
+                VerticalOptions="Center">
+                <VerticalStackLayout>
+                    <Label x:Name="Health Recommendation">Recommendation:</Label>
+                </VerticalStackLayout>
+            </Frame>
+        </Grid>
     </VerticalStackLayout>
 </ContentPage>

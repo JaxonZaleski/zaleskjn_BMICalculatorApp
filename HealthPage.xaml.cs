@@ -2,8 +2,12 @@ namespace zaleskjn_BMICalculatorApp;
 
 public partial class HealthPage : ContentPage
 {
-	public HealthPage()
+	string Choice;
+	double BMI;
+	public HealthPage(string choice, double bmi)
 	{
 		InitializeComponent();
+		Choice = choice;
+		BMI = bmi;
 	}
 }

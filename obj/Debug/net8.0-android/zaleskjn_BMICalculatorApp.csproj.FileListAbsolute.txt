@@ -1050,3 +1050,4 @@ C:\Users\zales\OneDrive\Desktop\Code\MobileApp\zaleskjn_BMICalculatorApp\zaleskj
 C:\Users\zales\OneDrive\Desktop\Code\MobileApp\zaleskjn_BMICalculatorApp\zaleskjn_BMICalculatorApp\obj\Debug\net8.0-android\stamp\_GenerateJavaStubs.stamp
 C:\Users\zales\OneDrive\Desktop\Code\MobileApp\zaleskjn_BMICalculatorApp\zaleskjn_BMICalculatorApp\obj\Debug\net8.0-android\stamp\_GeneratePackageManagerJava.stamp
 C:\Users\zales\OneDrive\Desktop\Code\MobileApp\zaleskjn_BMICalculatorApp\zaleskjn_BMICalculatorApp\obj\Debug\net8.0-android\stamp\_ResolveLibraryProjectImports.stamp
+C:\Users\zales\OneDrive\Desktop\Code\MobileApp\zaleskjn_BMICalculatorApp\zaleskjn_BMICalculatorApp\obj\Debug\net8.0-android\resizetizer\r\drawable\nextarrow.jpg
