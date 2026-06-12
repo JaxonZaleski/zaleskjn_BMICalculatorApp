@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zaleskjn_BMICalculatorApp.ResultPage"
+             Title="ResultPage">
+    <VerticalStackLayout>
+        <Grid RowDefinitions="Auto,Auto,Auto, *"
+            ColumnDefinitions="*,*"
+            Margin="20"
+            RowSpacing="30"
+            ColumnSpacing="20">
+
+            <Label Text="BMI Result"
+                Grid.Row="0"
+                Grid.Column="0"
+                Grid.ColumnSpan="2"
+                FontSize="Large"
+                TextColor="#0a0e29"/>
+            <!--Weight Slider-->
+            <Frame
+                Grid.Row="3"
+                Grid.Column="0"
+                Grid.ColumnSpan="2"
+                Padding="20"
+                CornerRadius="15"
+                HasShadow="True"
+                VerticalOptions="Start">
+                <Label></Label>
+            </Frame>
+            <!--Calculate Button-->
+            <Button Grid.Row="4"
+                 Grid.Column="0"
+                 Grid.ColumnSpan="2"
+                 Text="Calculate BMI"
+                 FontSize="Medium"
+                 Padding="20"
+                 FontAttributes="Bold"
+                 VerticalOptions="End"
+                 CornerRadius="15"
+                 BackgroundColor="#0a0e29"
+                 x:Name="BtnSubmit"
+                 Clicked="BtnSubmit_Clicked"/>
+        </Grid>
+
+    </VerticalStackLayout>
+</ContentPage>

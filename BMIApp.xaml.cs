@@ -1,3 +1,5 @@
+using System.Threading.Tasks;
+
 namespace zaleskjn_BMICalculatorApp;
 
 public partial class BMIApp : ContentPage
@@ -47,8 +49,9 @@ public partial class BMIApp : ContentPage
 
         
     }
-    private void Btn_Clicked(object sender, EventArgs e)
+    private void HealthRecommendations()
     {
+
         //What user needs to do under certain BMI categories
         string underweight = "  -Increase calorie intake with nutrient-" +
                              "rich foods (e.g., nuts, lean protein, whole grains).\n" +
@@ -153,5 +156,21 @@ public partial class BMIApp : ContentPage
                              "Ok");
             }
         }
+
     }
+    private void BtnSubmit_Clicked(object sender, EventArgs e)
+    {
+        //DisplayAlert("Your Calculated BMI Results Are:", "1", "Ok");
+
+        ToResultPage(sender, e);
+    }
+    //Sends to result page
+    async void ToResultPage(object sender, EventArgs e)
+    {
+        //await DisplayAlert("Your Calculated BMI Results Are:", "2", "Ok");
+
+        await Navigation.PushAsync(new ResultPage());
+        //await Shell.Current.GoToAsync(nameof(ResultPage));
+    }
+
 }

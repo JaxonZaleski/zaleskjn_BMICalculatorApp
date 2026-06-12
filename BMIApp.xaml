@@ -124,7 +124,7 @@
              CornerRadius="15"
              BackgroundColor="#0a0e29"
              x:Name="BtnSubmit"
-             Clicked="Btn_Clicked"/>
+             Clicked="BtnSubmit_Clicked"/>
     </Grid>
 </ContentPage>
     
